@@ -59,6 +59,20 @@
 | 2023 |        TIP        |      **【[LSUI](#LSUI)】**      | **【[百度网盘](https://pan.baidu.com/s/1of2V-n4vCZvoPrd_pfZhtQ?pwd=53yk)】** | **【[官方下载](https://www.kaggle.com/datasets/noureldin199/lsui-large-scale-underwater-image-dataset)】** | **【[Paper](https://ieeexplore.ieee.org/document/10129222)】** |                     **【Github】**                     | **【[Homepage](https://www.kaggle.com/datasets/noureldin199/lsui-large-scale-underwater-image-dataset)】** |
 |      |                    |                                    |                                                                                |                                                                                                              |                                                                  |                                                              |                                                                                                              |
 
+## Dataset-渔业水产
+
+| 年份 | 数据集 | 研究方向 | 数据规模 | 官方下载 | 相关项目 |
+| :---: | :--- | :--- | :--- | :--- | :---: |
+| 2012 | **F4K Detection and Tracking** | 水下鱼类检测与跟踪 | 17 段视频及 XML 标注 | [视频与标注（ZIP）](https://studentiunict-my.sharepoint.com/:u:/g/personal/simone_palazzo_unict_it/EUj8ONQ7KhJEnld2Y53t_dYBqXl9HN35-cfVpEc84PDF4A?e=wCGNtf&download=1) | [GitHub](https://github.com/perceivelab/f4k-detection-and-tracking) |
+| 2015 | **FishCLEF 2015** | 鱼类检测与物种识别 | 93 段视频（20 段训练、73 段测试） | [视频与标注（ZIP）](https://studentiunict-my.sharepoint.com/:u:/g/personal/simone_palazzo_unict_it/EWDSc51TFkdDkx3lKms0lykBppjKn4GMOsOvqVVIOa7MoQ?e=tH6NrD&download=1) | [GitHub](https://github.com/perceivelab/FishCLEF-2015) |
+| 2020 | **3D-ZeF** | 斑马鱼三维多目标跟踪 | 8 组双目视频 | [MOTChallenge](https://motchallenge.net/data/3D-ZeF20/) · [数据（ZIP）](https://motchallenge.net/data/3DZeF20.zip) | [GitHub](https://github.com/mapeAAU/3D-ZeF) |
+| 2021 | **Odor** | 斑马鱼应激与逃逸行为识别 | 47 段视频 | [Google Drive](https://drive.google.com/drive/folders/19owsu1NtMvQG6pfYjVeBLenTrb1mdYfe?usp=sharing) | [GitHub](https://github.com/sbanerj2/zebrafish_behavior) |
+| 2022 | **AFFIA3K** | 鱼类摄食强度识别 | 3,000 个音视频样本 | [视频](https://drive.google.com/drive/folders/1SFwB6Fa4Cnki995QPdQio8rODFkRmScH) · [音频](https://drive.google.com/drive/folders/18rzXRC4-wwzx3xUJA1Kb-ioIL_oAtcF3) | [GitHub](https://github.com/FishMaster93/AFFIA3K) |
+| 2024 | **AV-FFIA** | 多模态鱼类摄食强度识别 | 27,000 个音视频片段 | [分卷 1](https://zenodo.org/records/12759731) · [分卷 2](https://zenodo.org/records/11060195) · [分卷 3](https://zenodo.org/records/14619756) | [GitHub](https://github.com/FishMaster93/U-FFIA) |
+| 2024 | **SalmonScan** | 三文鱼疾病识别 | 1,208 张增强图像 | [Mendeley Data](https://data.mendeley.com/datasets/x3fz2nfm4w/3) | [GitHub](https://github.com/shoaibmehrab/salmon-scan) |
+
+> 数据规模参考 [He 等（2026）表 5](https://doi.org/10.1016/j.cosrev.2026.100896)。下载完整的 AV-FFIA 数据集需获取全部三个分卷。
+
 ## Dataset-其他
 
 | 2023 | ICCV   | 【[FishNet](#FishNet)】                                 | 【[百度网盘](https://pan.baidu.com/s/1COs0i-7aXK-S00ZgFRVRlQ?pwd=3u7a)】 | 【[官方下载](https://drive.google.com/file/d/1mqLoap9QIVGYaPJ7T_KSBfLxJOg2yFY3/view)】 |  【[Paper](https://ieeexplore.ieee.org/document/10377207)】  |    【[Github](https://github.com/faixan-khan/FishNet/)】     |       【[Homepage](https://fishnet-2023.github.io/)】        |
